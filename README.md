@@ -28,4 +28,3 @@ Using Java Stream API, the program supports:
 - Thread-safe data handling
 - Exception handling for file reading and thread execution
 - Real-time execution monitoring in console
-```
